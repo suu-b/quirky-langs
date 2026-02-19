@@ -1,0 +1,6 @@
+use counter as knowledge.
+exit = nogoals.
+
+module helloWorld {
+	if goal (nrOfPrintedLines(10)) then print("Hello World!").
+}

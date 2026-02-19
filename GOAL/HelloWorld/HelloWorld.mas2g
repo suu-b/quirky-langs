@@ -1,0 +1,10 @@
+define helloWorldAgent as agent {
+	use initCounter as init module.
+	use helloWorld as main module.
+	use updateCounter as event module.
+}
+
+
+launchpolicy{
+	launch helloWorldAgent.
+}
