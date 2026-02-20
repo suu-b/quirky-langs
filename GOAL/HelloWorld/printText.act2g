@@ -1,0 +1,6 @@
+use counter as knowledge.
+
+
+define printText(Text) with
+pre{ true }
+post{ true }

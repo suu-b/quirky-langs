@@ -1,6 +1,7 @@
 use counter as knowledge.
+use printText as actionspec.
 exit = nogoals.
 
 module helloWorld {
-	if goal (nrOfPrintedLines(10)) then print("Hello World!").
+	if goal (nrOfPrintedLines(10)) then printText("Hello World!").
 }
